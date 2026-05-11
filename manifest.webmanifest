@@ -1,0 +1,26 @@
+{
+    "name": "Telharte",
+    "short_name": "Telharte",
+    "description": "Site PWA da Telharte para telhados coloniais, pergolados e áreas gourmet.",
+    "lang": "pt-BR",
+    "start_url": "./",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#f7f2e8",
+    "theme_color": "#17201d",
+    "orientation": "portrait-primary",
+    "icons": [
+        {
+            "src": "icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ]
+}
